@@ -1,0 +1,23 @@
+{
+  "name": "claude-model-fallback-hooks",
+  "version": "1.0.0",
+  "description": "Zero-dependency Claude Code hooks (PostModelSwitch + Stop/SubagentStop) that detect silent model fallbacks and one-turn overload substitutions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mateo Cafferata",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node model-fallback-check.e2e.mjs && node model-fallback-notify.e2e.mjs",
+    "test:check": "node model-fallback-check.e2e.mjs",
+    "test:notify": "node model-fallback-notify.e2e.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "model-fallback",
+    "observability",
+    "zero-dependency"
+  ]
+}

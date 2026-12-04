@@ -1,0 +1,10 @@
+# Runtime logs, state, and E2E artifacts
+model-fallback.log
+model-fallback-seen.json
+*.e2e-result.json
+*.log
+
+# OS / Dependencies
+node_modules/
+.DS_Store
+Thumbs.db
